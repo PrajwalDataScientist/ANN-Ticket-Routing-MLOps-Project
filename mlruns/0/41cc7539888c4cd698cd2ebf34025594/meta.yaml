@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/41cc7539888c4cd698cd2ebf34025594/artifacts
+deleted_time: 1768226065833
+end_time: 1768226008590
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 41cc7539888c4cd698cd2ebf34025594
+run_name: upbeat-mouse-329
+run_uuid: 41cc7539888c4cd698cd2ebf34025594
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768225969334
+status: 4
+tags: []
+user_id: Prajwal B

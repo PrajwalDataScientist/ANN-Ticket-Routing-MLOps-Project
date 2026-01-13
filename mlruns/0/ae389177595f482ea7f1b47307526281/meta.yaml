@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/ae389177595f482ea7f1b47307526281/artifacts
+deleted_time: 1768226065833
+end_time: 1768225965335
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: ae389177595f482ea7f1b47307526281
+run_name: stylish-fox-485
+run_uuid: ae389177595f482ea7f1b47307526281
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768225956712
+status: 4
+tags: []
+user_id: Prajwal B

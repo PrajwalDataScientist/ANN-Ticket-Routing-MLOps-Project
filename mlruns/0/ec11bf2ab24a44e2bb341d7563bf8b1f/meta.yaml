@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/ec11bf2ab24a44e2bb341d7563bf8b1f/artifacts
+end_time: 1768226651669
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ec11bf2ab24a44e2bb341d7563bf8b1f
+run_name: bold-pig-119
+run_uuid: ec11bf2ab24a44e2bb341d7563bf8b1f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768226510309
+status: 4
+tags: []
+user_id: Prajwal B

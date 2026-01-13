@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/2d20e049d6b2449e9883d3f71fe7497d/artifacts
+end_time: 1768226137811
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2d20e049d6b2449e9883d3f71fe7497d
+run_name: intrigued-rook-205
+run_uuid: 2d20e049d6b2449e9883d3f71fe7497d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768226097618
+status: 4
+tags: []
+user_id: Prajwal B

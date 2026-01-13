@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/ed65fcff4f9947be83781d87aee5c7ca/artifacts
+end_time: 1768226492261
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ed65fcff4f9947be83781d87aee5c7ca
+run_name: delicate-mink-150
+run_uuid: ed65fcff4f9947be83781d87aee5c7ca
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768226480293
+status: 4
+tags: []
+user_id: Prajwal B

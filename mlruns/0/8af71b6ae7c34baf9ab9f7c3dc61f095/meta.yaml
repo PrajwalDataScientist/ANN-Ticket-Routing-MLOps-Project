@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/8af71b6ae7c34baf9ab9f7c3dc61f095/artifacts
+deleted_time: 1768225938692
+end_time: 1768224556040
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 8af71b6ae7c34baf9ab9f7c3dc61f095
+run_name: whimsical-bug-198
+run_uuid: 8af71b6ae7c34baf9ab9f7c3dc61f095
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768224515780
+status: 4
+tags: []
+user_id: Prajwal B
